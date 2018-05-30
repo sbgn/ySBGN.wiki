@@ -1,1 +1,21 @@
 Welcome to the ySBGN wiki!
+
+The ySBGN bidirectional converter translates metabolic pathways, developed in the <a href="https://www.yworks.com/products/yed">yEd Graph Editor</a> (using the GraphML format), into the Systems Biology Graphical Notation (SBGN-ML) standard format and inverse. 
+
+## Examples
+Several examples on metabolic pathways using the ySBGN:
+### SBGN-ML to yEd GraphML
+* ReconMap
+* <a href="https://github.com/eisbm/ySBGN/wiki/Example:-Central-plant-metabolism:-SBGN-to-GraphML">Central plant metabolism</a>
+* <a href="https://github.com/eisbm/ySBGN/wiki/Example:-Glycolysis:-SBGN-to-yEd-GraphML">Glycolysis </a>
+
+## Contributions
+For reporting an issue please use the <a href="https://github.com/eisbm/ySBGN/issues">Issue</a> page. Please also be aware of <a href="https://github.com/eisbm/ySBGN/wiki/Limitations">limitations</a> of the tool.
+
+## News
+We are happy that announce that the ySBGN converter is being extended for translation of signalling pathways.
+
+## Contact
+We would be happy to hear from your experience and for feedback, any issues/ suggestions on this, please contact us by email to <a href="mailto:ibalaur@eisbm.org">ibalaur@eisbm.org</a> or <a href="mailto:amazein@eisbm.org">amazein@eisbm.org</a>.
+
+
