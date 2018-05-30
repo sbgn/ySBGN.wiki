@@ -1,6 +1,6 @@
 The input SBGN file is available on the SBGN resources: [https://github.com/sbgn/libsbgn/tree/master/example-files](https://github.com/sbgn/libsbgn/tree/master/example-files).
 
-The output yEd GraphML central plant metabolism file, generated using the ySBGN converter, can be downloaded from the [example files](https://github.com/eisbm/ySBGN/tree/master/example_files) folder.
+The output yEd GraphML central plant metabolism file, generated using the ySBGN converter, can be downloaded from the [example files](https://github.com/sbgn/ySBGN/tree/master/example_files) folder.
 
 <table>
 <tr>
@@ -9,6 +9,6 @@ The output yEd GraphML central plant metabolism file, generated using the ySBGN 
 </tr>
 <tr>
 <td>yEd</td>
-<td><img src="https://github.com/eisbm/ySBGN/wiki/figures/central_plant_metabolism_yEd.png" width="500px"></td>
+<td><img src="https://github.com/sbgn/ySBGN/wiki/figures/central_plant_metabolism_yEd.png" width="500px"></td>
 </tr>
 </table>
