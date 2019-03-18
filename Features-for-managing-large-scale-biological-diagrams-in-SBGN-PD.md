@@ -1,4 +1,4 @@
-A brief comparison of the tools we used is provided in Table 1.
+A brief comparison of the tools we used for editing large biological diagrams is provided in Table 1.
 
 ### Table 1. Features for managing large scale biological diagrams in SBGN PD
 <table>
