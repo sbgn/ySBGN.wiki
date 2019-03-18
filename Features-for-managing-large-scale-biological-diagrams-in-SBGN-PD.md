@@ -1,7 +1,7 @@
 Table 1: Information on available editors for biological maps in the SBGN PD language The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
 
 <table>
-<tr><td>**Editor name**</td><td>**Availability**</td><td>**Reference**</td></tr>
+<tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
 <tr><td>BIOCHAM</td><td>[http://contraintes.inria.fr/biocham/](http://contraintes.inria.fr/biocham/)</td><td>(Jovanovska et al., 2010)</td></tr>
 <tr><td>Biographer</td><td>[https://code.google.com/archive/p/biographer/](https://code.google.com/archive/p/biographer/)</td><td>(Krause et al., 2013)</td></tr>
 <tr><td>CellDesigner</td><td>http://www.celldesigner.org/[http://www.celldesigner.org/](http://www.celldesigner.org/)</td><td>(Funahashi et al., 2007)</td></tr>
