@@ -1,5 +1,4 @@
-
-# Table 1: Information* on available editors for biological maps in the SBGN PD language The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
+Table 1: Information on available editors for biological maps in the SBGN PD language The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
 
 <table>
 <tr><td>**Editor name**</td><td>**Availability**</td><td>**Reference**</td></tr>
