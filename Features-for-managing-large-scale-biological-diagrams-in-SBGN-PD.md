@@ -4,9 +4,9 @@ Table 1: Information on available editors for biological maps in the SBGN PD lan
 <tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
 <tr><td>BIOCHAM</td><td><a href="http://contraintes.inria.fr/biocham/">http://contraintes.inria.fr/biocham/</a></td><td><a href="https://www.researchgate.net/publication/47706493_SBGN_support_in_BIOCHAM">(Jovanovska et al., 2010)<a/></td></tr>
 <tr><td>Biographer</td><td><a href="https://code.google.com/archive/p/biographer/">https://code.google.com/archive/p/biographer/</a></td><td><a href"https://www.ncbi.nlm.nih.gov/pubmed/?term=Biographer%3A+web-based+editing+and+rendering+of+SBGN+compliant+biochemical+networks>(Krause et al., 2013)</a></td></tr>
-<tr><td>CellDesigner</td><td><a href="http://www.celldesigner.org/">http://www.celldesigner.org/</a></td><td>(Funahashi et al., 2007)</td></tr>
-<tr><td>ChiBE</td><td><a href="https://code.google.com/archive/p/chibe/">https://code.google.com/archive/p/chibe/</a></td><td>(Babur et al., 2014)</td></tr>
-<tr><td>Dunnart</td><td><a href="https://github.com/mjwybrow/dunnart/">https://github.com/mjwybrow/dunnart/</a></td><td>((Dwyer et al., 2009)</td></tr>
+<tr><td>CellDesigner</td><td><a href="http://www.celldesigner.org/">http://www.celldesigner.org/</a></td><td><a href="Integration of CellDesigner and SABIO-RK">(Funahashi et al., 2007)<a/></td></tr>
+<tr><td>ChiBE</td><td><a href="https://code.google.com/archive/p/chibe/">https://code.google.com/archive/p/chibe/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=integrating+biological+pathways+and+genomic+profiles+with+ChiBE+2">(Babur et al., 2014)</a></td></tr>
+<tr><td>Dunnart</td><td><a href="https://github.com/mjwybrow/dunnart/">https://github.com/mjwybrow/dunnart/</a></td><td><a href="https://www.researchgate.net/publication/221557356_Dunnart_A_Constraint-Based_Network_Diagram_Authoring_Tool">(Dwyer et al., 2009)<a/></td></tr>
 <tr><td>geneXplain platform</td><td><a href="http://genexplain.com/genexplain-platform/">http://genexplain.com/genexplain-platform/</a></td><td>no</td></tr>
 <tr><td>Krayon for SBGN</td><td><a href="https://github.com/wiese42/krayon4sbgn">https://github.com/wiese42/krayon4sbgn</a></td><td>no</td></tr>
 <tr><td>Netbuilder’</td><td><a href="https://sourceforge.net/projects/apostrophe/">https://sourceforge.net/projects/apostrophe/</a></td><td>(Brown et al., 2002)</td></tr>
