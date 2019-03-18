@@ -11,7 +11,7 @@ Table 1: Information on available editors for biological maps in the SBGN PD lan
 <tr><td>Krayon for SBGN</td><td><a href="https://github.com/wiese42/krayon4sbgn">https://github.com/wiese42/krayon4sbgn</a></td><td>no</td></tr>
 <tr><td>Netbuilder’</td><td><a href="https://sourceforge.net/projects/apostrophe/">https://sourceforge.net/projects/apostrophe/</a></td><td>(Brown et al., 2002)</td></tr>
 <tr><td>Newt Editor</td><td><a href="http://newteditor.org/">http://newteditor.org/</a></td><td>no</td></tr>
-<tr><td>PathVisio</td><td><a href="http://www.pathvisio.org/plugin/sbgn-plugin/">http://www.pathvisio.org/plugin/sbgn-plugin/</a></td><td>(van Iersel et al., 2008)</td></tr>
+<tr><td>PathVisio</td><td><a href="http://www.pathvisio.org/plugin/sbgn-plugin/">http://www.pathvisio.org/plugin/sbgn-plugin/</a></td><td><href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Presenting+and+exploring+biological+pathways+with+PathVisio">(van Iersel et al., 2008)<a/></td></tr>
 <tr><td>SBGN-ED</td><td><a href="https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/">https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Editing%2C+validating+and+translating+of+SBGN+maps">(Czauderna et al., 2010)</a></td></tr>
 <tr><td>SBGNTikZ</td><td><a href="https://github.com/Adrienrougny/sbgntikz">https://github.com/Adrienrougny/sbgntikz</a></td><td>no</td></tr>
 <tr><td>yEd Graph Editor</td><td><a href="https://www.yworks.com/products/yed">https://www.yworks.com/products/yed</a></td><td>no</td></tr>
