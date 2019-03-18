@@ -1,23 +1,22 @@
-Supplementary file 1
 
-Table 1 Information on available editors for biological maps in the SBGN PD language. The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
+# Table 1: Information* on available editors for biological maps in the SBGN PD language The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
 
 <table>
-<tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
-<tr><td>BIOCHAM</td><td>http://contraintes.inria.fr/biocham/</td><td>(Jovanovska et al., 2010)</td></tr>
-<tr><td>Biographer</td><td>https://code.google.com/archive/p/biographer/</td><td>(Krause et al., 2013)</td></tr>
-<tr><td>CellDesigner</td><td>http://www.celldesigner.org/ </td><td>(Funahashi et al., 2007)</td></tr>
-<tr><td>ChiBE</td><td>https://code.google.com/archive/p/chibe/</td><td>(Babur et al., 2014)</td></tr>
-<tr><td>Dunnart</td><td>https://github.com/mjwybrow/dunnart/ </td><td>((Dwyer et al., 2009)</td></tr>
-<tr><td>ChiBE</td><td>https://code.google.com/archive/p/chibe/</td><td>(Babur et al., 2014)</td></tr>
-<tr><td>geneXplain platform</td><td>http://genexplain.com/genexplain-platform/ </td><td>no</td></tr>
-<tr><td>Krayon for SBGN</td><td>https://github.com/wiese42/krayon4sbgn </td><td>no</td></tr>
-<tr><td>Netbuilder’</td><td>https://sourceforge.net/projects/apostrophe/</td><td>(Brown et al., 2002)</td></tr>
-<tr><td>Newt Editor</td><td>http://newteditor.org/</td><td>no</td></tr>
-<tr><td>PathVisio</td><td>http://www.pathvisio.org/plugin/sbgn-plugin/</td><td>(van Iersel et al., 2008)</td></tr>
-<tr><td>SBGN-ED</td><td>https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/ </td><td>(Czauderna et al., 2010)</td></tr>
-<tr><td>SBGNTikZ</td><td>https://github.com/Adrienrougny/sbgntikz </td><td>no</td></tr>
-<tr><td>yEd Graph Editor</td><td>https://www.yworks.com/products/yed</td><td>no</td></tr>
+<tr><td>**Editor name**</td><td>**Availability**</td><td>**Reference**</td></tr>
+<tr><td>BIOCHAM</td><td>[http://contraintes.inria.fr/biocham/](http://contraintes.inria.fr/biocham/)</td><td>(Jovanovska et al., 2010)</td></tr>
+<tr><td>Biographer</td><td>[https://code.google.com/archive/p/biographer/](https://code.google.com/archive/p/biographer/)</td><td>(Krause et al., 2013)</td></tr>
+<tr><td>CellDesigner</td><td>http://www.celldesigner.org/[http://www.celldesigner.org/](http://www.celldesigner.org/)</td><td>(Funahashi et al., 2007)</td></tr>
+<tr><td>ChiBE</td><td>[https://code.google.com/archive/p/chibe/](https://code.google.com/archive/p/chibe/)</td><td>(Babur et al., 2014)</td></tr>
+<tr><td>Dunnart</td><td>[https://github.com/mjwybrow/dunnart/](https://github.com/mjwybrow/dunnart/)</td><td>((Dwyer et al., 2009)</td></tr>
+<tr><td>ChiBE</td><td>[https://code.google.com/archive/p/chibe/](https://code.google.com/archive/p/chibe/)</td><td>(Babur et al., 2014)</td></tr>
+<tr><td>geneXplain platform</td><td>[http://genexplain.com/genexplain-platform/](http://genexplain.com/genexplain-platform/)</td><td>no</td></tr>
+<tr><td>Krayon for SBGN</td><td>[https://github.com/wiese42/krayon4sbgn](https://github.com/wiese42/krayon4sbgn)</td><td>no</td></tr>
+<tr><td>Netbuilder’</td><td>[https://sourceforge.net/projects/apostrophe/](https://sourceforge.net/projects/apostrophe/)</td><td>(Brown et al., 2002)</td></tr>
+<tr><td>Newt Editor</td><td>[http://newteditor.org/](http://newteditor.org/)</td><td>no</td></tr>
+<tr><td>PathVisio</td><td>[http://www.pathvisio.org/plugin/sbgn-plugin/](http://www.pathvisio.org/plugin/sbgn-plugin/)</td><td>(van Iersel et al., 2008)</td></tr>
+<tr><td>SBGN-ED</td><td>[https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/](https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/)</td><td>(Czauderna et al., 2010)</td></tr>
+<tr><td>SBGNTikZ</td><td>[https://github.com/Adrienrougny/sbgntikz](https://github.com/Adrienrougny/sbgntikz)</td><td>no</td></tr>
+<tr><td>yEd Graph Editor</td><td>[https://www.yworks.com/products/yed](https://www.yworks.com/products/yed)</td><td>no</td></tr>
 </table>
 
 
