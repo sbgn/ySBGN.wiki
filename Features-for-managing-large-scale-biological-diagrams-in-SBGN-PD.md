@@ -17,9 +17,11 @@ Table 1: Information on available editors for biological maps in the SBGN PD lan
 <tr><td>yEd Graph Editor</td><td><a href="https://www.yworks.com/products/yed">https://www.yworks.com/products/yed</a></td><td>no</td></tr>
 </table>
 
+A brief comparison of the tools we used is provided in Table 2.
+
 Table 2. Features for managing large scale biological diagrams in SBGN PD 
 <table>
-<tr><td>**Features**</td><td>yEd</td><td>CellDesigner</td><td>VANTED</td><td>Newt</td></tr>
+<tr><td><b>Features</b></td><td>yEd</td><td>CellDesigner</td><td>VANTED</td><td>Newt</td></tr>
 <tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
 <tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
 <tr><td>Large diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
