@@ -16,6 +16,6 @@ For reporting an issue please use the <a href="https://github.com/sbgn/ySBGN/iss
 We are happy that announce that the ySBGN converter is being extended for translation of signalling pathways.
 
 ## Contact
-We would be happy to hear from your experience and for feedback, any issues/ suggestions on this, please contact us by email to <a href="mailto:ibalaur@eisbm.org">ibalaur@eisbm.org</a> or <a href="mailto:amazein@eisbm.org">amazein@eisbm.org</a>.
+We would be happy to hear from your experience and for feedback, any issues/ suggestions on this, please contact us by email to <a href="mailto:irinaa.balaur@gmail.com">irinaa.balaur@gmail.com</a> or <a href="mailto:alexander.mazein@uni.lu">alexander.mazein@uni.lu</a>.
 
 
