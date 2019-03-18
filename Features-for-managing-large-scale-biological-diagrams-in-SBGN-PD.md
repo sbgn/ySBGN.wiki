@@ -1,7 +1,23 @@
-Table 1: Information on available editors for biological maps in the SBGN PD language The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
+A brief comparison of the tools we used is provided in Table 1.
+
+### Table 1. Features for managing large scale biological diagrams in SBGN PD
+<table>
+<tr><td><b>Features</b></td><td><b>yEd</b></td><td><b>CellDesigner</b></td><td><b>VANTED</b></td><td><b>Newt</b></td></tr>
+<tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
+<tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>Large diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
+<tr><td>Usability: on-the-fly snap-to-line functionality</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
+<tr><td>Usability: Colours for lines</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
+<tr><td>Accessible web version</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
+<tr><td>Drawing offline</td><td>+</td><td>+</td><td>+</td><td>-</td></tr>
+</table>
+
+A list of available editors for biological maps in the SBGN PD language is provided in Table 2. The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
+
+### Table 2: Information on available editors for biological maps in the SBGN PD language 
 
 <table>
-<tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
+<tr><td><b>Editor name</b></td><td><b>Availability</b></td><td><b>Reference</b></td></tr>
 <tr><td>BIOCHAM</td><td><a href="http://contraintes.inria.fr/biocham/">http://contraintes.inria.fr/biocham/</a></td><td><a href="https://www.researchgate.net/publication/47706493_SBGN_support_in_BIOCHAM">(Jovanovska et al., 2010)<a/></td></tr>
 <tr><td>Biographer</td><td><a href="https://code.google.com/archive/p/biographer/">https://code.google.com/archive/p/biographer/</a></td><td><a href"https://www.ncbi.nlm.nih.gov/pubmed/?term=Biographer%3A+web-based+editing+and+rendering+of+SBGN+compliant+biochemical+networks>(Krause et al., 2013)</a></td></tr>
 <tr><td>CellDesigner</td><td><a href="http://www.celldesigner.org/">http://www.celldesigner.org/</a></td><td><a href="Integration of CellDesigner and SABIO-RK">(Funahashi et al., 2007)<a/></td></tr>
@@ -15,20 +31,6 @@ Table 1: Information on available editors for biological maps in the SBGN PD lan
 <tr><td>SBGN-ED</td><td><a href="https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/">https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Editing%2C+validating+and+translating+of+SBGN+maps">(Czauderna et al., 2010)</a></td></tr>
 <tr><td>SBGNTikZ</td><td><a href="https://github.com/Adrienrougny/sbgntikz">https://github.com/Adrienrougny/sbgntikz</a></td><td>no</td></tr>
 <tr><td>yEd Graph Editor</td><td><a href="https://www.yworks.com/products/yed">https://www.yworks.com/products/yed</a></td><td>no</td></tr>
-</table>
-
-A brief comparison of the tools we used is provided in Table 2.
-
-Table 2. Features for managing large scale biological diagrams in SBGN PD 
-<table>
-<tr><td><b>Features</b></td><td>yEd</td><td>CellDesigner</td><td>VANTED</td><td>Newt</td></tr>
-<tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
-<tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
-<tr><td>Large diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
-<tr><td>Usability: on-the-fly snap-to-line functionality</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
-<tr><td>Usability: Colours for lines</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
-<tr><td>Accessible web version</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
-<tr><td>Drawing offline</td><td>+</td><td>+</td><td>+</td><td>-</td></tr>
 </table>
 
 
