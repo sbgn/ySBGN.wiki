@@ -2,48 +2,24 @@ Supplementary file 1
 
 Table 1 Information on available editors for biological maps in the SBGN PD language. The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
 
-Editor name 
-Availability
-Reference
-BIOCHAM
-http://contraintes.inria.fr/biocham/ 
-(Jovanovska et al., 2010)
-Biographer
-https://code.google.com/archive/p/biographer/ 
-(Krause et al., 2013)
-CellDesigner
-http://www.celldesigner.org/ 
-(Funahashi et al., 2007)
-ChiBE
-https://code.google.com/archive/p/chibe/ 
-(Babur et al., 2014)
-Dunnart
-https://github.com/mjwybrow/dunnart/ 
-(Dwyer et al., 2009)
-geneXplain platform
-http://genexplain.com/genexplain-platform/ 
-no
-Krayon for SBGN
-https://github.com/wiese42/krayon4sbgn 
-no
-Netbuilder’
-https://sourceforge.net/projects/apostrophe/ 
-(Brown et al., 2002)
-Newt Editor
-http://newteditor.org/ 
-no
-PathVisio
-http://www.pathvisio.org/plugin/sbgn-plugin/ 
-(van Iersel et al., 2008)
-SBGN-ED
-https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/ 
-(Czauderna et al., 2010)
-SBGNTikZ
-https://github.com/Adrienrougny/sbgntikz 
-no
-yEd Graph Editor
-https://www.yworks.com/products/yed 
-no
+<table>
+<tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
+<tr><td>BIOCHAM</td><td>http://contraintes.inria.fr/biocham/</td><td>(Jovanovska et al., 2010)</td></tr>
+<tr><td>Biographer</td><td>https://code.google.com/archive/p/biographer/</td><td>(Krause et al., 2013)</td></tr>
+<tr><td>CellDesigner</td><td>http://www.celldesigner.org/ </td><td>(Funahashi et al., 2007)</td></tr>
+<tr><td>ChiBE</td><td>https://code.google.com/archive/p/chibe/</td><td>(Babur et al., 2014)</td></tr>
+<tr><td>Dunnart</td><td>https://github.com/mjwybrow/dunnart/ </td><td>((Dwyer et al., 2009)</td></tr>
+<tr><td>ChiBE</td><td>https://code.google.com/archive/p/chibe/</td><td>(Babur et al., 2014)</td></tr>
+<tr><td>geneXplain platform</td><td>http://genexplain.com/genexplain-platform/ </td><td>no</td></tr>
+<tr><td>Krayon for SBGN</td><td>https://github.com/wiese42/krayon4sbgn </td><td>no</td></tr>
+<tr><td>Netbuilder’</td><td>https://sourceforge.net/projects/apostrophe/</td><td>(Brown et al., 2002)</td></tr>
+<tr><td>Newt Editor</td><td>http://newteditor.org/</td><td>no</td></tr>
+<tr><td>PathVisio</td><td>http://www.pathvisio.org/plugin/sbgn-plugin/</td><td>(van Iersel et al., 2008)</td></tr>
+<tr><td>SBGN-ED</td><td>https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/ </td><td>(Czauderna et al., 2010)</td></tr>
+<tr><td>SBGNTikZ</td><td>https://github.com/Adrienrougny/sbgntikz </td><td>no</td></tr>
+<tr><td>yEd Graph Editor</td><td>https://www.yworks.com/products/yed</td><td>no</td></tr>
+</table>
+
 
 Table 2. Features for managing large scale biological diagrams in SBGN PD 
 Features 
