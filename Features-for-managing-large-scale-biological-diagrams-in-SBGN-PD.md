@@ -3,8 +3,8 @@ Table 1: Information on available editors for biological maps in the SBGN PD lan
 <table>
 <tr><td>Editor name</td><td>Availability</td><td>Reference</td></tr>
 <tr><td>BIOCHAM</td><td><a href="http://contraintes.inria.fr/biocham/">http://contraintes.inria.fr/biocham/</a></td><td>(Jovanovska et al., 2010)</td></tr>
-<tr><td>Biographer</td><td>[https://code.google.com/archive/p/biographer/](https://code.google.com/archive/p/biographer/)</td><td>(Krause et al., 2013)</td></tr>
-<tr><td>CellDesigner</td><td>http://www.celldesigner.org/[http://www.celldesigner.org/](http://www.celldesigner.org/)</td><td>(Funahashi et al., 2007)</td></tr>
+<tr><td>Biographer</td><td><a href="https://code.google.com/archive/p/biographer/">https://code.google.com/archive/p/biographer/</a></td><td>(Krause et al., 2013)</td></tr>
+<tr><td>CellDesigner</td><td>[http://www.celldesigner.org/](http://www.celldesigner.org/)</td><td>(Funahashi et al., 2007)</td></tr>
 <tr><td>ChiBE</td><td>[https://code.google.com/archive/p/chibe/](https://code.google.com/archive/p/chibe/)</td><td>(Babur et al., 2014)</td></tr>
 <tr><td>Dunnart</td><td>[https://github.com/mjwybrow/dunnart/](https://github.com/mjwybrow/dunnart/)</td><td>((Dwyer et al., 2009)</td></tr>
 <tr><td>ChiBE</td><td>[https://code.google.com/archive/p/chibe/](https://code.google.com/archive/p/chibe/)</td><td>(Babur et al., 2014)</td></tr>
