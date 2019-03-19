@@ -7,7 +7,7 @@ In the yEd Graph Editor (https://www.yworks.com/products/yed), there is no dedic
 <img src="https://github.com/sbgn/ySBGN/wiki/figures/SBGN_vs_yEd_process.png" width="500px">
 
 
-_Figure 1: The SBGN process glyph vs. the yEd process glyph. _
+_Figure 1: The SBGN process glyph vs. the yEd process glyph._
 
 _In black are represented the process glyph (square box) and the ports (black line). In red are represented the incoming and outgoing arcs. The SBGN process glyph connects to these arcs through the ports which is represented by the two black lines on each side of the square box. The representation of yEd of a process does not take into account ports: the incoming and outgoing arcs are directly connected to the process square box._
 
