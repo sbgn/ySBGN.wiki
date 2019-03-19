@@ -27,7 +27,6 @@ The SBGN operator class is stored as the node label in yEd SBGN Palette.</td></t
 <tr><td>(right-oriented) tag</td><td>the (right-oriented) Tag shape</td><td>com.yworks.sbgn.Tag with the com.yworks.sbgn.style.inverse attribute set to true</td></tr>
 <tr><td>unit of information</td><td>the Unit of Information shape</td><td>com.yworks.sbgn.UnitOfInformation</td></tr>
 <tr><td>unspecified entity</td><td>the Unspecified Entity</td><td>com.yworks.sbgn.UnspecifiedEntity</td></tr>
-
 <tr><td>uncertain process</td><td>the Uncertain Process shape</td><td>a regular process shape with a question mark as its label</td></tr>
 <tr><td>catalysis</td><td>the Catalysis edge</td><td>a line with the end equal to a white circle</td></tr>
 <tr><td>consumption</td><td>the Consumption edge</td><td>a simple line</td></tr>
