@@ -2,7 +2,7 @@ Welcome to the ySBGN wiki!
 
 The ySBGN bidirectional converter translates metabolic pathways, developed in the <a href="https://www.yworks.com/products/yed">yEd Graph Editor</a> (using the GraphML format), into the Systems Biology Graphical Notation (SBGN-ML) standard format and inverse. 
 
-A brief comparison of the tools we used to edit biological diagrams in the SBGN Process Description language is available in the [Editors](https://github.com/sbgn/ySBGN/wiki/Features-editor) page.
+A brief comparison of the tools we used to edit biological diagrams in the SBGN Process Description language is available in the [Editors](https://github.com/sbgn/ySBGN/wiki/Editors) page.
 
 ## Examples
 Several examples on metabolic pathways using the ySBGN:
