@@ -1,3 +1,5 @@
+The SBGN Palette (introduced in yEd since the 3.17.1 release) offers direct representation of the SBGN elements in the yEd Graph Editor format. 
+
 ### Table 1. SBGN PD elements and their representation in the yEd SBGN Palette
 
 <table>
