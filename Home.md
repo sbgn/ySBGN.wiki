@@ -5,11 +5,7 @@ The ySBGN bidirectional converter translates metabolic pathways, developed in th
 A brief comparison of the tools we used to edit biological diagrams in the SBGN Process Description language is available in the [Editors](https://github.com/sbgn/ySBGN/wiki/Editors) page.
 
 ## Examples
-Several examples on metabolic pathways using the ySBGN:
-### SBGN-ML to yEd GraphML
-* <a href="https://github.com/sbgn/ySBGN/wiki/Example:-ReconMap2_01:-SBGN-to-yEd-GraphML">ReconMap2_01</a>
-* <a href="https://github.com/sbgn/ySBGN/wiki/Example:-Central-plant-metabolism:-SBGN-to-GraphML">Central plant metabolism</a>
-* <a href="https://github.com/sbgn/ySBGN/wiki/Example:-Glycolysis:-SBGN-to-yEd-GraphML">Glycolysis </a>
+Several examples on metabolic pathways using the ySBGN are available in the [Examples](https://github.com/sbgn/ySBGN/wiki/Examples) page.
 
 ## Contributions
 For reporting an issue please use the <a href="https://github.com/sbgn/ySBGN/issues">Issue</a> page. Please also be aware of <a href="https://github.com/sbgn/ySBGN/wiki/Limitations">limitations</a> of the tool.
