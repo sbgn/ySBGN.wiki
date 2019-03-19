@@ -5,7 +5,7 @@ A brief comparison of the tools we used for editing large biological diagrams is
 <tr><td><b>Features</b></td><td><b>yEd</b></td><td><b>CellDesigner</b></td><td><b>SBGN-ED</b></td><td><b>Newt</b></td></tr>
 <tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
 <tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
-<tr><td>Large diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
+<tr><td>Large-scale diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
 <tr><td>Usability: on-the-fly snap-to-line functionality</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
 <tr><td>Usability: colours for lines</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
 <tr><td>Accessible web version</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
