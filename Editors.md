@@ -1,9 +1,9 @@
 A brief comparison of the tools we used for editing large biological diagrams is provided in Table 1.
 
-### Table 1. Features for managing large scale biological diagrams in SBGN PD
+### Table 1. Features for managing large scale biological diagrams in SBGN Process Descriptio (PD)
 <table>
 <tr><td><b>Features</b></td><td><b>yEd</b></td><td><b>CellDesigner</b></td><td><b>SBGN-ED</b></td><td><b>Newt</b></td></tr>
-<tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
+<tr><td>Drawing directly in SBGN PD</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
 <tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
 <tr><td>Large-scale diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
 <tr><td>Usability: on-the-fly snap-to-line functionality</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
