@@ -37,7 +37,7 @@ The SBGN operator class is stored as the node label in yEd SBGN Palette.</td></t
 <tr><td>stimulation</td><td>the Stimulation edge</td><td>an arrow with the head equal to a white delta </td></tr>
 </table>
 
-However, several SBGN elements do not have a specific correspondent in yEd SBGN Pallete and we applied the following translation rules (also included in the [Limitations](https://github.com/sbgn/ySBGN/wiki/Limitations) page):
+However, several SBGN elements do not have a specific correspondent in yEd SBGN Palette and we applied the following translation rules (also included in the [Limitations](https://github.com/sbgn/ySBGN/wiki/Limitations) page):
 ### Translation from SBGN to yEd GraphML:
 * complex formation and dissociation (black dots and white dots) were transformed into the generic process.
 
