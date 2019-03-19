@@ -2,7 +2,7 @@ A brief comparison of the tools we used for editing large biological diagrams is
 
 ### Table 1. Features for managing large scale biological diagrams in SBGN PD
 <table>
-<tr><td><b>Features</b></td><td><b>yEd</b></td><td><b>CellDesigner</b></td><td><b>VANTED</b></td><td><b>Newt</b></td></tr>
+<tr><td><b>Features</b></td><td><b>yEd</b></td><td><b>CellDesigner</b></td><td><b>SBGN-ED</b></td><td><b>Newt</b></td></tr>
 <tr><td>Drawing in SBGN Process Description</td><td>+</td><td>-</td><td>+</td><td>+</td></tr>
 <tr><td>SBGN-ML export</td><td>-</td><td>+</td><td>+</td><td>+</td></tr>
 <tr><td>Large diagrams</td><td>+</td><td>+</td><td>-</td><td>+</td></tr>
