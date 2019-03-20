@@ -12,7 +12,7 @@ A brief comparison of the tools we used for editing large biological diagrams is
 <tr><td>Drawing offline</td><td>+</td><td>+</td><td>+</td><td>-</td></tr>
 </table>
 
-A list of available editors for biological maps in the SBGN PD language is provided in Table 2. The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the list of software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
+A list of available editors for biological maps in the SBGN PD language is provided in Table 2. The list is based on information provided on the [SBGN website](http://sbgn.github.io/sbgn/software_support/). We selected alphabetically the software with i) valid URLs for executable files and/or for source code files and/or ii) references available.
 
 ### Table 2: Information on available editors for biological maps in the SBGN PD language 
 
