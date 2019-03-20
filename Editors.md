@@ -23,14 +23,14 @@ A list of available editors for biological maps in the SBGN PD language is provi
 <tr><td>CellDesigner</td><td><a href="http://www.celldesigner.org/">http://www.celldesigner.org/</a></td><td><a href="Integration of CellDesigner and SABIO-RK">(Funahashi et al., 2007)<a/></td></tr>
 <tr><td>ChiBE</td><td><a href="https://code.google.com/archive/p/chibe/">https://code.google.com/archive/p/chibe/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=integrating+biological+pathways+and+genomic+profiles+with+ChiBE+2">(Babur et al., 2014)</a></td></tr>
 <tr><td>Dunnart</td><td><a href="https://github.com/mjwybrow/dunnart/">https://github.com/mjwybrow/dunnart/</a></td><td><a href="https://www.researchgate.net/publication/221557356_Dunnart_A_Constraint-Based_Network_Diagram_Authoring_Tool">(Dwyer et al., 2009)<a/></td></tr>
-<tr><td>geneXplain platform</td><td><a href="http://genexplain.com/genexplain-platform/">http://genexplain.com/genexplain-platform/</a></td><td>no</td></tr>
-<tr><td>Krayon for SBGN</td><td><a href="https://github.com/wiese42/krayon4sbgn">https://github.com/wiese42/krayon4sbgn</a></td><td>no</td></tr>
+<tr><td>geneXplain platform</td><td><a href="http://genexplain.com/genexplain-platform/">http://genexplain.com/genexplain-platform/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=30357946">(Blazquez et al., 2018)</a></td></tr>
+<tr><td>Krayon for SBGN</td><td><a href="https://github.com/wiese42/krayon4sbgn">https://github.com/wiese42/krayon4sbgn</a></td><td>n/a</td></tr>
 <tr><td>Netbuilder’</td><td><a href="https://sourceforge.net/projects/apostrophe/">https://sourceforge.net/projects/apostrophe/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/12027436">(Brown et al., 2002)<a/></td></tr>
-<tr><td>Newt Editor</td><td><a href="http://newteditor.org/">http://newteditor.org/</a></td><td>no</td></tr>
+<tr><td>Newt Editor</td><td><a href="http://newteditor.org/">http://newteditor.org/</a></td><td>n/a</td></tr>
 <tr><td>PathVisio</td><td><a href="http://www.pathvisio.org/plugin/sbgn-plugin/">http://www.pathvisio.org/plugin/sbgn-plugin/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2569944/">(van Iersel et al., 2008)</a></td></tr>
 <tr><td>SBGN-ED</td><td><a href="https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/">https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/</a></td><td><a href="https://www.ncbi.nlm.nih.gov/pubmed/?term=Editing%2C+validating+and+translating+of+SBGN+maps">(Czauderna et al., 2010)</a></td></tr>
-<tr><td>SBGNTikZ</td><td><a href="https://github.com/Adrienrougny/sbgntikz">https://github.com/Adrienrougny/sbgntikz</a></td><td>no</td></tr>
-<tr><td>yEd Graph Editor</td><td><a href="https://www.yworks.com/products/yed">https://www.yworks.com/products/yed</a></td><td>no</td></tr>
+<tr><td>SBGNTikZ</td><td><a href="https://github.com/Adrienrougny/sbgntikz">https://github.com/Adrienrougny/sbgntikz</a></td><td>n/a</td></tr>
+<tr><td>yEd Graph Editor</td><td><a href="https://www.yworks.com/products/yed">https://www.yworks.com/products/yed</a></td><td>n/a</td></tr>
 </table>
 
 
